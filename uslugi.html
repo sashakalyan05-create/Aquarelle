@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акварель – Услуги</title>
+    <style>
+        /* (вставьте сюда общие стили из index.html – они идентичны) */
+         * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e0f7fa; /* нежно-голубой */
+            color: #1a2a3a;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .container { max-width: 1200px; margin: 0 auto; width: 100%; flex: 1; }
+        header {
+            text-align: center;
+            padding: 30px 0 20px;
+            background: rgba(255,255,255,0.6);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        header h1 { font-size: 2.8rem; font-weight: 300; letter-spacing: 2px; color: #00796b; }
+        header p { font-size: 1.2rem; color: #4f5b62; margin-top: 5px; }
+        nav {
+            background: rgba(255,255,255,0.7);
+            border-radius: 50px;
+            padding: 15px 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px 20px;
+        }
+        nav a {
+            color: #00695c;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 6px 14px;
+            border-radius: 30px;
+            transition: background 0.2s, color 0.2s, transform 0.1s;
+            background: rgba(255,255,255,0.3);
+        }
+        nav a:hover {
+            background: #b2dfdb;
+            color: #004d40;
+            transform: scale(1.02);
+        }
+        .page-block {
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+            border-radius: 24px;
+            padding: 30px 35px;
+            margin-bottom: 40px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+        }
+        .page-block h2 {
+            font-size: 2rem;
+            font-weight: 300;
+            color: #00796b;
+            border-bottom: 2px solid #b2dfdb;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+        .page-block p, .page-block li {
+            font-size: 1.05rem;
+            color: #263238;
+        }
+        .page-block ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .page-block ul li {
+            padding: 4px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .page-block ul li::before {
+            content: "•";
+            color: #00897b;
+            font-weight: bold;
+            position: absolute;
+            left: 4px;
+        }
+        footer {
+            background: rgba(255,255,255,0.6);
+            border-radius: 20px;
+            padding: 20px 30px;
+            margin-top: 20px;
+            text-align: center;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.03);
+        }
+        footer .socials {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        footer .socials a {
+            color: #00796b;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 500;
+            transition: color 0.2s, transform 0.2s;
+            background: rgba(255,255,255,0.3);
+            padding: 6px 18px;
+            border-radius: 40px;
+        }
+        footer .socials a:hover {
+            color: #004d40;
+            transform: scale(1.05);
+            background: #b2dfdb;
+        }
+        footer .copy {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #546e7a;
+        }
+		max-width: 700px {
+            header h1 { font-size: 2rem; }
+            nav { border-radius: 30px; padding: 12px 15px; gap: 8px 12px; }
+            nav a { font-size: 0.95rem; padding: 4px 12px; }
+            .page-block { padding: 20px 18px; }
+            .page-block h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header><h1>🌸 Акварель</h1><p>Салон красоты и уюта</p></header>
+    <nav>
+        <a href="uslugi.html">Услуги</a>
+        <a href="prajs.html">Прайс на услуги</a>
+        <a href="certificates.html">Сертификаты и абонементы</a>
+        <a href="specialisty.html">Специалисты</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="vacancies.html">Вакансии</a>
+    </nav>
+    <div class="page-block">
+        <h2>Наши услуги</h2>
+        <ul>
+            <li><strong>Парикмахерские услуги</strong> – стрижки, окрашивание, укладки, причёски.</li>
+            <li><strong>Маникюр и педикюр</strong> – классический, аппаратный, дизайн ногтей.</li>
+            <li><strong>Косметология</strong> – чистки, пилинги, массаж лица, уходовые процедуры.</li>
+            <li><strong>Массаж</strong> – общий, лечебный, антицеллюлитный, стоун-терапия.</li>
+            <li><strong>Эпиляция</strong> – восковая, сахарная, лазерная.</li>
+            <li><strong>Визаж</strong> – дневной, вечерний, свадебный макияж.</li>
+        </ul>
+    </div>
+    <footer>
+        <div class="socials">
+            <a href="#" target="_blank">📸 Instagram</a>
+            <a href="#" target="_blank">📘 VK</a>
+            <a href="#" target="_blank">🐦 Twitter</a>
+            <a href="#" target="_blank">📱 Telegram</a>
+            <a href="#" target="_blank">▶️ YouTube</a>
+        </div>
+        <div class="copy">&copy; 2026 Салон красоты «Акварель». Все права защищены.</div>
+    </footer>
+</div>
+</body>
+</html>
